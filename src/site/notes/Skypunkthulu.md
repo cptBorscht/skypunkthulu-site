@@ -45,7 +45,7 @@ hostile red through to allied green. They shift between sessions.
 - [[NPCs/Alonzo Montemerrat\|Alonzo Montemerrat]]
 - [[NPCs/Bardle Shanksworth\|Bardle Shanksworth]]
 - [[NPCs/Bernice Weekend AKA Smarts\|Bernice Weekend AKA Smarts]]
-- [[NPCs/Cyndil _Jessie_ Trueshot\|Cyndil _Jessie_ Trueshot]]
+- [[NPCs/Cyndil (Jessie) Trueshot\|Cyndil (Jessie) Trueshot]]
 - [[NPCs/Doc Furn\|Doc Furn]]
 - [[NPCs/Dream-Priestess Fiona\|Dream-Priestess Fiona]]
 - [[NPCs/Elba Zabili\|Elba Zabili]]

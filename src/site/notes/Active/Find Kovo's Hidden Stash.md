@@ -5,4 +5,4 @@
 
 
 [[characters/Kovo\|Kovo]]'s stash is on Goa Zo.
-[[NPCs/Cyndil _Jessie_ Trueshot\|Cyndil _Jessie_ Trueshot]] can help.
+[[NPCs/Cyndil (Jessie) Trueshot\|Cyndil (Jessie) Trueshot]] can help.
