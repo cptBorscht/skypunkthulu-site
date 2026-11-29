@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/cyndil-jessie-trueshot/","dg-note-properties":{"Attitude":95}}
+{"dg-publish":true,"permalink":"/np-cs/cyndil-jessie-trueshot/","dg-note-properties":{"Attitude":100}}
 ---
 
 
