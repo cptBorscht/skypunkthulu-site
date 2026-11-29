@@ -16,4 +16,4 @@ The Celestial Courts are apparently after her, but not for any crimes logged any
 
 Met on Spring Mai 6, 1223, on the Resort Skyland of Druun.
 
-She *strongly* requested that you take her to Goa Zo, where you landed on Spring Mai 13, 1223.
+She *strongly* requested that you take her to Goa Zo, where you landed on 1/10/1224
