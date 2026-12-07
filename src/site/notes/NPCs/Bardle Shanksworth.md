@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/bardle-shanksworth/","dg-note-properties":{"Attitude":0}}
+{"dg-publish":true,"permalink":"/np-cs/bardle-shanksworth/","dg-note-properties":{"Attitude":0,"deceased":"true"}}
 ---
 
 
