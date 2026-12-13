@@ -8,8 +8,8 @@
 
 Elf
 
-She is the ringleader of the Eosturlings, an organization equal parts criminal and circus.  
+She is the extremely crafty ringleader of the Eosturlings, an organization equal parts criminal enterprise and circus troupe.  
 
-Framed Cirque de la Nuit (our adventurers) for the theft at [[NPCs/Alonzo Montemerrat\|Alonzo Montemerrat]]'s party, putting the adventurers on his mother's and Doc Furn's shit list.
+She framed Cirque de la Nuit (our adventurers) for the theft at [[NPCs/Alonzo Montemerrat\|Alonzo Montemerrat]]'s party, putting the adventurers on his mother's and Doc Furn's shit list (Eldritch Society).
 
 Recently embarrassed by Cirque de la Nuit in Ventissa, she has retreated into the darkness to plan her vengeance.
