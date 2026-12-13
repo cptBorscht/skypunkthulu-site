@@ -13,7 +13,7 @@
 
 > [!important] Current Quest(s)
 > [[Active/Research the Occulare\|Research the Occulare]] 
-> [[Active/Help Jessie Save The Occulare Glaaza\|Help Jessie Save The Occulare Glaaza]]
+> [[DM/Help Jessie Save The Occulare Glaaza\|Help Jessie Save The Occulare Glaaza]]
 > [[Active/Fuck Off and Start A Zoo\|Fuck Off and Start A Zoo]]
 
 
