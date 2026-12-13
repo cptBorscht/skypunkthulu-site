@@ -11,7 +11,7 @@ The animals in your care are growing, and continuing to travel with them is beco
 ![Pasted image 20261212143639.png\|566](/img/user/Pasted%20image%2020261212143639.png)
 
 *Stephen* the Tricertop-hatted Tricerotops seeks noble purpose.
-![Pasted image 20261212202228.png](/img/user/Pasted%20image%2020261212202228.png)
+![Pasted image 20261212205857.png](/img/user/Pasted%20image%2020261212205857.png)
 
 *Unnamed Axlobster-monster*  ???
 ![Pasted image 20261212145018.png\|425](/img/user/Pasted%20image%2020261212145018.png)
