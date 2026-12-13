@@ -8,14 +8,11 @@ Some theorize Their power holds up the very sky-continents, and work to  underst
 
 Offering worship, sometimes genuine, sometimes well-enough feigned, we sustain these Strange Beings.  and Skyaian people get Eldritch technology made of brass and energy.  With magic in the hands of many, civilization and science now reshaped, the civilizations of Skyaia are thriving, and changing.
 
-The magic and the physical, ever in a strange dance, now yield the strangest times, and the Calamity not a millennium behind us.. The time may come yet that we feel the Cataclysm's aftershocks.**
-
-This garden is the crew's shared reference: what you can buy, who
-you have met, and what you are still tangled up in.
+The magic and the physical, ever in a strange dance, now yield the strangest times, and the Calamity not a millennium behind us.. The time may come yet that we feel the Cataclysm's aftershocks
 
 ## The Item Shop
 
-All "Shops" and all shops from the city you're in will be fair game in session. Use the filter box on any catalog to search by name. Ctrl + K search is very useful on this site.
+All "Shops" and all shops from the city you're in will be fair game in session. Use the filter box on any catalog to search by name. Ctrl + K search is very useful on this site.  You must be in very good standing with a City or Eldritch Entity to be allowed to use the local shops freely.
 
 ### Skyaia & Mythos storefronts
 
