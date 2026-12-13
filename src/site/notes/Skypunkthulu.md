@@ -2,6 +2,39 @@
 {"dg-publish":true,"permalink":"/skypunkthulu/","title":"Skypunkthulu","tags":["gardenEntry"],"dg-note-properties":{"hideInGraph":true,"hideInSearch":true,"title":"Skypunkthulu"}}
 ---
 
+## Threads Still Open
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+
+
+> [!important] Current Quest
+> [[Active/Research the Occulare\|Research the Occulare]]
+
+
+</div></div>
+
+
+- [[Active/Espionage in Izel\|Espionage in Izel]]
+- [[Active/Find Kovo's Hidden Stash\|Find Kovo's Hidden Stash]]
+- [[Active/Fuck Off and Start A Zoo\|Fuck Off and Start A Zoo]]
+- [[Active/Mysterious Bal Bal Deck\|Mysterious Bal Bal Deck]]
+- [[Active/Orphan Crushing Machine\|Orphan Crushing Machine]]
+- [[Active/Project Joining\|Project Joining]]
+- [[Active/Read Fiona's Books\|Read Fiona's Books]]
+- [[Active/Research the Occulare\|Research the Occulare]]
+- [[Active/The Cult of Marcus\|The Cult of Marcus]]
+- [[Active/Uncover Your Origins\|Uncover Your Origins]]
+- [[Active/Unlock the Brass Capsule\|Unlock the Brass Capsule]]
+- [[Active/Unlock the Power to Stop Time\|Unlock the Power to Stop Time]]
+- [[Active/Where's the Collosus Going\|Where's the Collosus Going]]
+- [[Active/Why Are They After Elba\|Why Are They After Elba]]
+
+## Background
+
 Not malicious, not not malicious, Eldritch Beings came to a mutual enough symbiosis with the denizens of the new Skyaia.
 
 Some theorize Their power holds up the very sky-continents, and work to  understand and cooperate with Them.  Others plot to rid the universe of these things - to restore the universe and undo the Cataclysm.  Like every epoch of civilization's history, most just do what they have to do to survive.
@@ -10,7 +43,7 @@ Offering worship, sometimes genuine, sometimes well-enough feigned, we sustain t
 
 The magic and the physical, ever in a strange dance, now yield the strangest times, and the Calamity not a millennium behind us.. The time may come yet that we feel the Cataclysm's aftershocks
 
-## The Item Shop
+## The Item Shops
 
 All "Shops" and all shops from the city you're in will be fair game in session. Use the filter box on any catalog to search by name. Ctrl + K search is very useful on this site.  You must be in very good standing with a City or Eldritch Entity to be allowed to use the local shops freely.
 
@@ -58,36 +91,6 @@ hostile red through to allied green. They shift between sessions.
 - [[NPCs/Redrick, Son of Redrickson\|Redrick, Son of Redrickson]]
 - [[NPCs/Valentine Lafferty\|Valentine Lafferty]]
 
-## Threads Still Open
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-
-
-> [!important] Current Quest
-> [[Active/Research the Occulare\|Research the Occulare]]
-
-
-</div></div>
-
-
-- [[Active/Espionage in Izel\|Espionage in Izel]]
-- [[Active/Find Kovo's Hidden Stash\|Find Kovo's Hidden Stash]]
-- [[Active/Fuck Off and Start A Zoo\|Fuck Off and Start A Zoo]]
-- [[Active/Mysterious Bal Bal Deck\|Mysterious Bal Bal Deck]]
-- [[Active/Orphan Crushing Machine\|Orphan Crushing Machine]]
-- [[Active/Project Joining\|Project Joining]]
-- [[Active/Read Fiona's Books\|Read Fiona's Books]]
-- [[Active/Research the Occulare\|Research the Occulare]]
-- [[Active/The Cult of Marcus\|The Cult of Marcus]]
-- [[Active/Uncover Your Origins\|Uncover Your Origins]]
-- [[Active/Unlock the Brass Capsule\|Unlock the Brass Capsule]]
-- [[Active/Unlock the Power to Stop Time\|Unlock the Power to Stop Time]]
-- [[Active/Where's the Collosus Going\|Where's the Collosus Going]]
-- [[Active/Why Are They After Elba\|Why Are They After Elba]]
 
 ---
 
